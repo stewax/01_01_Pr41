@@ -1,9 +1,9 @@
 ﻿using System.Runtime.CompilerServices;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
-using TimeLord_MVVM_Kazakov.ViewModell;
+using TimeLord_MVVM_Osennikov.ViewModell;
 
-namespace TimeLord_MVVM_Kazakov.Modell
+namespace TimeLord_MVVM_Osennikov.Modell
 {
     public class Stopwatch : INotifyPropertyChanged
     {

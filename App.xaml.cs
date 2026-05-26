@@ -5,7 +5,7 @@ using System.Data;
 using System.Linq;
 using System.Windows;
 
-namespace TimeLord_MVVM_Kazakov
+namespace TimeLord_MVVM_Osennikov
 {
     /// <summary>
     /// Логика взаимодействия для App.xaml

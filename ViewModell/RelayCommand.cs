@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Windows.Input;
 
-namespace TimeLord_MVVM_Kazakov.ViewModell
+namespace TimeLord_MVVM_Osennikov.ViewModell
 {
     public class RelayCommand : ICommand
     {

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace TimeLord_MVVM_Kazakov.Properties
+namespace TimeLord_MVVM_Osennikov.Properties
 {
 
 
@@ -44,7 +44,7 @@ namespace TimeLord_MVVM_Kazakov.Properties
             {
                 if ((resourceMan == null))
                 {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("TimeLord_MVVM_Kazakov.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("TimeLord_MVVM_Osennikov.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;

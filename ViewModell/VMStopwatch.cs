@@ -2,9 +2,9 @@
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Windows.Threading;
-using TimeLord_MVVM_Kazakov.Modell;
+using TimeLord_MVVM_Osennikov.Modell;
 
-namespace TimeLord_MVVM_Kazakov.ViewModell
+namespace TimeLord_MVVM_Osennikov.ViewModell
 {
     public class VMStopwatch : INotifyPropertyChanged
     {

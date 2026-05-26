@@ -12,7 +12,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace TimeLord_MVVM_Kazakov
+namespace TimeLord_MVVM_Osennikov
 {
     /// <summary>
     /// Логика взаимодействия для MainWindow.xaml

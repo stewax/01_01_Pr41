@@ -11,9 +11,9 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using TimeLord_MVVM_Kazakov.ViewModell;
+using TimeLord_MVVM_Osennikov.ViewModell;
 
-namespace TimeLord_MVVM_Kazakov.View
+namespace TimeLord_MVVM_Osennikov.View
 {
     /// <summary>
     /// Логика взаимодействия для Main.xaml

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace TimeLord_MVVM_Kazakov.Properties
+namespace TimeLord_MVVM_Osennikov.Properties
 {
 
 
